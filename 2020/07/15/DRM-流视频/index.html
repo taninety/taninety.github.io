@@ -34,7 +34,61 @@
     
 
 
-<meta name="generator" content="Hexo 8.1.2"></head>
+<!-- hexo injector head_end start -->
+<style>
+    .body-container { max-width: 800px; }
+    .post-details { min-width: 0; }
+    .post-content { overflow-wrap: break-word; }
+    .post-supplement {
+        margin-block: 1rem;
+        padding: .5rem .8rem;
+        border-inline-start: 2px solid #ddd;
+    }
+    .post-supplement > summary { cursor: pointer; }
+    .post-supplement[open] > summary { margin-block-end: .75rem; }
+    .post-toc { margin-block-end: 1.25rem; }
+    .post-toc summary { cursor: pointer; font-weight: 600; }
+    .post-toc ol {
+        list-style: none;
+        margin: .4rem 0;
+        padding-inline-start: .8rem;
+    }
+    .post-toc nav > ol { padding-inline-start: 0; }
+    .post-toc li { margin-block: .2rem; }
+    .post-toc nav > ol > li { margin-block: .45rem; }
+    .post-details .post-toc a {
+        display: block;
+        line-height: 1.45;
+        box-shadow: none;
+        overflow-wrap: break-word;
+    }
+    .post-details .post-toc nav > ol > li > a { font-weight: 600; }
+    .post-details .post-toc a:hover { text-decoration: underline; }
+
+    @media (min-width: 1200px) {
+        .body-container:has(.post-toc-slot) {
+            margin-inline-start: max(16px, calc((100% - 1048px) / 2));
+            margin-inline-end: auto;
+        }
+        .post-content:has(> .post-toc-slot) { position: relative; }
+        .post-toc-slot {
+            position: absolute;
+            inset-block: 0;
+            inset-inline-start: calc(100% + 1.5rem);
+            width: 14rem;
+        }
+        .post-toc {
+            position: sticky;
+            top: 1.5rem;
+            max-height: calc(100dvh - 3rem);
+            overflow: auto;
+            padding-inline-start: .8rem;
+            border-inline-start: 1px solid #ddd;
+            margin: 0;
+        }
+    }
+</style>
+<!-- hexo injector head_end end --><meta name="generator" content="Hexo 8.1.2"></head>
 
 <body>
     <div class="body-container">
@@ -68,7 +122,15 @@
             </div>
             
             <div class="post-content">
-                <h2 id="问题"><a href="#问题" class="headerlink" title="问题"></a>问题</h2><p>1.怎么判断一个网站使用的是什么DRM技术？比如YoutubeMoive，比如あにてれ</p>
+                <div class="post-toc-slot">
+<details class="post-toc" open>
+<summary>目录</summary>
+<nav aria-label="文章目录">
+<ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%97%AE%E9%A2%98"><span class="toc-text">问题</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%8E%A2%E7%B4%A2%E5%AE%9E%E8%B7%B5"><span class="toc-text">探索实践</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%BC%96%E8%AF%91-Chromium"><span class="toc-text">编译 Chromium</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BF%AE%E6%94%B9-Chromium"><span class="toc-text">修改 Chromium</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%8E%B7%E5%8F%96-png-%E6%96%87%E4%BB%B6"><span class="toc-text">获取 png 文件</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%8B%E4%B8%80%E6%AD%A5%E8%AE%A1%E5%88%92"><span class="toc-text">下一步计划</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%9B%B8%E5%85%B3%E5%B7%A5%E5%85%B7"><span class="toc-text">相关工具</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"><span class="toc-text">参考资料</span></a></li></ol>
+</nav>
+</details>
+</div>
+<h2 id="问题"><a href="#问题" class="headerlink" title="问题"></a>问题</h2><p>1.怎么判断一个网站使用的是什么DRM技术？比如YoutubeMoive，比如あにてれ</p>
 <p>2.哪些相关术语？</p>
 <p>以下根据 <a target="_blank" rel="noopener" href="https://shaka-player-demo.appspot.com/demo/#build=uncompiled">Shaka-player-demo</a> 筛选列表获得</p>
 <p>Manifest</p>

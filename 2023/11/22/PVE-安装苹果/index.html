@@ -34,7 +34,61 @@
     
 
 
-<meta name="generator" content="Hexo 8.1.2"></head>
+<!-- hexo injector head_end start -->
+<style>
+    .body-container { max-width: 800px; }
+    .post-details { min-width: 0; }
+    .post-content { overflow-wrap: break-word; }
+    .post-supplement {
+        margin-block: 1rem;
+        padding: .5rem .8rem;
+        border-inline-start: 2px solid #ddd;
+    }
+    .post-supplement > summary { cursor: pointer; }
+    .post-supplement[open] > summary { margin-block-end: .75rem; }
+    .post-toc { margin-block-end: 1.25rem; }
+    .post-toc summary { cursor: pointer; font-weight: 600; }
+    .post-toc ol {
+        list-style: none;
+        margin: .4rem 0;
+        padding-inline-start: .8rem;
+    }
+    .post-toc nav > ol { padding-inline-start: 0; }
+    .post-toc li { margin-block: .2rem; }
+    .post-toc nav > ol > li { margin-block: .45rem; }
+    .post-details .post-toc a {
+        display: block;
+        line-height: 1.45;
+        box-shadow: none;
+        overflow-wrap: break-word;
+    }
+    .post-details .post-toc nav > ol > li > a { font-weight: 600; }
+    .post-details .post-toc a:hover { text-decoration: underline; }
+
+    @media (min-width: 1200px) {
+        .body-container:has(.post-toc-slot) {
+            margin-inline-start: max(16px, calc((100% - 1048px) / 2));
+            margin-inline-end: auto;
+        }
+        .post-content:has(> .post-toc-slot) { position: relative; }
+        .post-toc-slot {
+            position: absolute;
+            inset-block: 0;
+            inset-inline-start: calc(100% + 1.5rem);
+            width: 14rem;
+        }
+        .post-toc {
+            position: sticky;
+            top: 1.5rem;
+            max-height: calc(100dvh - 3rem);
+            overflow: auto;
+            padding-inline-start: .8rem;
+            border-inline-start: 1px solid #ddd;
+            margin: 0;
+        }
+    }
+</style>
+<!-- hexo injector head_end end --><meta name="generator" content="Hexo 8.1.2"></head>
 
 <body>
     <div class="body-container">
@@ -68,7 +122,15 @@
             </div>
             
             <div class="post-content">
-                <p>注：仅供个人复用，步骤暂时不全，慢慢完善</p>
+                <div class="post-toc-slot">
+<details class="post-toc" open>
+<summary>目录</summary>
+<nav aria-label="文章目录">
+<ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%89%E8%A3%85PVE%E7%B3%BB%E7%BB%9F"><span class="toc-text">安装PVE系统</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%88%9B%E5%BB%BAubuntu%E8%99%9A%E6%8B%9F%E6%9C%BA"><span class="toc-text">创建ubuntu虚拟机</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%8E%B7%E5%8F%96%E8%8B%B9%E6%9E%9C%E6%81%A2%E5%A4%8D%E9%95%9C%E5%83%8F"><span class="toc-text">获取苹果恢复镜像</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%8E%B7%E5%8F%96Opencore%E9%95%9C%E5%83%8F"><span class="toc-text">获取Opencore镜像</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%88%9B%E5%BB%BAmac%E8%99%9A%E6%8B%9F%E6%9C%BA"><span class="toc-text">创建mac虚拟机</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%89%E8%A3%85mac%E7%B3%BB%E7%BB%9F"><span class="toc-text">安装mac系统</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%88%B6%E4%BD%9Cpve%E6%A8%A1%E6%9D%BF"><span class="toc-text">制作pve模板</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E4%BA%9B%E6%96%B9%E4%BE%BF%E9%85%8D%E7%BD%AE"><span class="toc-text">一些方便配置</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86"><span class="toc-text">问题处理</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E9%93%BE%E6%8E%A5"><span class="toc-text">参考链接</span></a></li></ol>
+</nav>
+</details>
+</div>
+<p>注：仅供个人复用，步骤暂时不全，慢慢完善</p>
 <h2 id="安装PVE系统"><a href="#安装PVE系统" class="headerlink" title="安装PVE系统"></a>安装PVE系统</h2><p>下载<a target="_blank" rel="noopener" href="https://www.proxmox.com/en/downloads">PVE镜像文件</a>，如<code>proxmox-ve_8.0-2.iso</code></p>
 <p>写入U盘，或者使用ventoy制作多系统启动U盘</p>
 <p>电脑安装PVE系统，和安装其他操作系统一样流程</p>

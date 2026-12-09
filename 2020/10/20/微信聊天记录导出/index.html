@@ -34,7 +34,61 @@
     
 
 
-<meta name="generator" content="Hexo 8.1.2"></head>
+<!-- hexo injector head_end start -->
+<style>
+    .body-container { max-width: 800px; }
+    .post-details { min-width: 0; }
+    .post-content { overflow-wrap: break-word; }
+    .post-supplement {
+        margin-block: 1rem;
+        padding: .5rem .8rem;
+        border-inline-start: 2px solid #ddd;
+    }
+    .post-supplement > summary { cursor: pointer; }
+    .post-supplement[open] > summary { margin-block-end: .75rem; }
+    .post-toc { margin-block-end: 1.25rem; }
+    .post-toc summary { cursor: pointer; font-weight: 600; }
+    .post-toc ol {
+        list-style: none;
+        margin: .4rem 0;
+        padding-inline-start: .8rem;
+    }
+    .post-toc nav > ol { padding-inline-start: 0; }
+    .post-toc li { margin-block: .2rem; }
+    .post-toc nav > ol > li { margin-block: .45rem; }
+    .post-details .post-toc a {
+        display: block;
+        line-height: 1.45;
+        box-shadow: none;
+        overflow-wrap: break-word;
+    }
+    .post-details .post-toc nav > ol > li > a { font-weight: 600; }
+    .post-details .post-toc a:hover { text-decoration: underline; }
+
+    @media (min-width: 1200px) {
+        .body-container:has(.post-toc-slot) {
+            margin-inline-start: max(16px, calc((100% - 1048px) / 2));
+            margin-inline-end: auto;
+        }
+        .post-content:has(> .post-toc-slot) { position: relative; }
+        .post-toc-slot {
+            position: absolute;
+            inset-block: 0;
+            inset-inline-start: calc(100% + 1.5rem);
+            width: 14rem;
+        }
+        .post-toc {
+            position: sticky;
+            top: 1.5rem;
+            max-height: calc(100dvh - 3rem);
+            overflow: auto;
+            padding-inline-start: .8rem;
+            border-inline-start: 1px solid #ddd;
+            margin: 0;
+        }
+    }
+</style>
+<!-- hexo injector head_end end --><meta name="generator" content="Hexo 8.1.2"></head>
 
 <body>
     <div class="body-container">
@@ -68,7 +122,15 @@
             </div>
             
             <div class="post-content">
-                <h2 id="实验环境"><a href="#实验环境" class="headerlink" title="实验环境"></a>实验环境</h2><p>Android Q，手机已获取Root权限</p>
+                <div class="post-toc-slot">
+<details class="post-toc" open>
+<summary>目录</summary>
+<nav aria-label="文章目录">
+<ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%9E%E9%AA%8C%E7%8E%AF%E5%A2%83"><span class="toc-text">实验环境</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%93%8D%E4%BD%9C%E6%B5%81%E7%A8%8B"><span class="toc-text">操作流程</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"><span class="toc-text">参考资料</span></a></li></ol>
+</nav>
+</details>
+</div>
+<h2 id="实验环境"><a href="#实验环境" class="headerlink" title="实验环境"></a>实验环境</h2><p>Android Q，手机已获取Root权限</p>
 <h2 id="操作流程"><a href="#操作流程" class="headerlink" title="操作流程"></a>操作流程</h2><h4 id="1-获取数据库文件"><a href="#1-获取数据库文件" class="headerlink" title="1. 获取数据库文件"></a>1. 获取数据库文件</h4><p><code>EnMicroMsg.db</code> 路径： <code>/data/data/com.tencent.mm/MicroMsg/{userid}/EnMicroMsg.db</code></p>
 <h4 id="2-获取数据库密码"><a href="#2-获取数据库密码" class="headerlink" title="2. 获取数据库密码"></a>2. 获取数据库密码</h4><p>手机IMEI 和 微信uin 拼接的字符串 MD5(32位小写)加密 取前7位</p>
 <p>手机IMEI：Android Q及以上使用默认值 <code>1234567890ABCDEF</code><br>微信uin：<code>/data/data/com.tencent.mm/shared_prefs/system_config_prefs.xml</code> 中 <code>default_uin</code>，一般为10位数字 (可能为负数)</p>

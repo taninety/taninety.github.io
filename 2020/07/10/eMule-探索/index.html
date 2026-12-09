@@ -34,7 +34,61 @@
     
 
 
-<meta name="generator" content="Hexo 8.1.2"></head>
+<!-- hexo injector head_end start -->
+<style>
+    .body-container { max-width: 800px; }
+    .post-details { min-width: 0; }
+    .post-content { overflow-wrap: break-word; }
+    .post-supplement {
+        margin-block: 1rem;
+        padding: .5rem .8rem;
+        border-inline-start: 2px solid #ddd;
+    }
+    .post-supplement > summary { cursor: pointer; }
+    .post-supplement[open] > summary { margin-block-end: .75rem; }
+    .post-toc { margin-block-end: 1.25rem; }
+    .post-toc summary { cursor: pointer; font-weight: 600; }
+    .post-toc ol {
+        list-style: none;
+        margin: .4rem 0;
+        padding-inline-start: .8rem;
+    }
+    .post-toc nav > ol { padding-inline-start: 0; }
+    .post-toc li { margin-block: .2rem; }
+    .post-toc nav > ol > li { margin-block: .45rem; }
+    .post-details .post-toc a {
+        display: block;
+        line-height: 1.45;
+        box-shadow: none;
+        overflow-wrap: break-word;
+    }
+    .post-details .post-toc nav > ol > li > a { font-weight: 600; }
+    .post-details .post-toc a:hover { text-decoration: underline; }
+
+    @media (min-width: 1200px) {
+        .body-container:has(.post-toc-slot) {
+            margin-inline-start: max(16px, calc((100% - 1048px) / 2));
+            margin-inline-end: auto;
+        }
+        .post-content:has(> .post-toc-slot) { position: relative; }
+        .post-toc-slot {
+            position: absolute;
+            inset-block: 0;
+            inset-inline-start: calc(100% + 1.5rem);
+            width: 14rem;
+        }
+        .post-toc {
+            position: sticky;
+            top: 1.5rem;
+            max-height: calc(100dvh - 3rem);
+            overflow: auto;
+            padding-inline-start: .8rem;
+            border-inline-start: 1px solid #ddd;
+            margin: 0;
+        }
+    }
+</style>
+<!-- hexo injector head_end end --><meta name="generator" content="Hexo 8.1.2"></head>
 
 <body>
     <div class="body-container">
@@ -68,7 +122,15 @@
             </div>
             
             <div class="post-content">
-                <p>2020年了，我竟然重新对 emule 产生了兴趣<br>记录几个使用过程中遇到的问题</p>
+                <div class="post-toc-slot">
+<details class="post-toc" open>
+<summary>目录</summary>
+<nav aria-label="文章目录">
+<ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BF%9E%E6%8E%A5%E9%97%AE%E9%A2%98"><span class="toc-text">连接问题</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#LowID-%E9%97%AE%E9%A2%98"><span class="toc-text">LowID 问题</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"><span class="toc-text">参考资料</span></a></li></ol>
+</nav>
+</details>
+</div>
+<p>2020年了，我竟然重新对 emule 产生了兴趣<br>记录几个使用过程中遇到的问题</p>
 <h2 id="连接问题"><a href="#连接问题" class="headerlink" title="连接问题"></a>连接问题</h2><p>1.服务器连接</p>
 <p>“从 URL 更新 server.met” 输入以下任一网址，点击“更新”</p>
 <ul>
